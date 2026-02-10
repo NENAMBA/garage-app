@@ -25,13 +25,16 @@
         <!-- ========== Left Sidebar Start ========== -->
         <div class="left-side-menu">
             <div class="h-100" data-simplebar>
-                
+
                 <!-- Logo -->
                 <div class="logo-box">
                     <a href="{{ route('dashboard') }}" class="logo logo-dark text-center">
-                        <span class="logo-lg">
-                            <h3 class="text-w mb-0">🚗 GARAGE</h3>
-                        </span>
+                         <img src="{{ asset('assets/images/imagegarage.png') }}" alt="Garage Logo"  width="250px" >
+                        {{-- <span class="logo-lg">
+                            <h3 class="text-wj
+                             mb-0">🚗 GARAGE</h3>
+                        </span> --}}
+
                         <span class="logo-sm">
                             <span class="fs-4">🚗</span>
                         </span>
